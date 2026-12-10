@@ -273,12 +273,8 @@ i.e Cadence IES command for compile: ncverilog +access+rwc -compile filename.v
 Left side select the file and in Tools: launch verilog compiler with current selection will get enable. Click it to compile the code
 
 Worklib is the directory where all the compiled codes are stored while Snapshot will have output of elaboration which in turn goes for simulation
-## case:
+
 <img width="1920" height="1200" alt="Screenshot 2026-10-31 155310" src="https://github.com/user-attachments/assets/4b582561-3cef-4a91-9a16-6d01e5118778" />
-
-## ifelse:
-<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/9e2f16f1-5169-41d7-8818-0acb2a725b27" />
-
 
 #### Fig 4: Compiled database in WorkLib
 After compilation, it will come under worklib. You can see on the right side window
@@ -324,14 +320,19 @@ Simulations allow dumping design and test bench signals into a waveform
 Steps for simulation – Run the simulation command with simulator options
 
 #### Fig 6: Design Browser window for simulation
+## case:
 <img width="1920" height="1200" alt="Screenshot 2026-10-31 155418" src="https://github.com/user-attachments/assets/69051c88-5651-442d-b989-17c3d3c9b91f" />
+
+## ifelse:
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/9dea8784-b66a-4e5b-8d6a-1052d57bd15d" />
 
 
 #### Fig 7: Simulation Waveform Window
 <img width="1920" height="1200" alt="Screenshot 2026-10-31 161032" src="https://github.com/user-attachments/assets/e11b13ed-5c1e-48a0-9b38-6284b63f8be8" />
 
 ## ifelse:
-<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/04b70756-8e04-4cf9-bbb8-76561820e9cb" />
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/8cb8a9d4-3b31-42b6-895a-01744a479a8a" />
+
 
 
 Synthesis requires three files as follows,
