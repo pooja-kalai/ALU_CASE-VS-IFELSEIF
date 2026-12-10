@@ -216,6 +216,8 @@ or
 •linux:/> nclaunch& // On subsequent calls to NCVERILOG
 
 It will invoke the nclaunch window for functional simulation. We can compile, elaborate and simulate it using Multiple Steps.
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/270c5e19-5bee-42c1-a3c4-32a4bb6bdb0a" />
+
 
 ## Setting Multi-step simulation
 <img width="1920" height="1200" alt="Screenshot 2026-10-31 155026" src="https://github.com/user-attachments/assets/2845c324-b5eb-4de8-9a5e-4edfa5b6a0cf" />
@@ -271,8 +273,12 @@ i.e Cadence IES command for compile: ncverilog +access+rwc -compile filename.v
 Left side select the file and in Tools: launch verilog compiler with current selection will get enable. Click it to compile the code
 
 Worklib is the directory where all the compiled codes are stored while Snapshot will have output of elaboration which in turn goes for simulation
-
+## case:
 <img width="1920" height="1200" alt="Screenshot 2026-10-31 155310" src="https://github.com/user-attachments/assets/4b582561-3cef-4a91-9a16-6d01e5118778" />
+
+## ifelse:
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/9e2f16f1-5169-41d7-8818-0acb2a725b27" />
+
 
 #### Fig 4: Compiled database in WorkLib
 After compilation, it will come under worklib. You can see on the right side window
@@ -324,6 +330,9 @@ Steps for simulation – Run the simulation command with simulator options
 #### Fig 7: Simulation Waveform Window
 <img width="1920" height="1200" alt="Screenshot 2026-10-31 161032" src="https://github.com/user-attachments/assets/e11b13ed-5c1e-48a0-9b38-6284b63f8be8" />
 
+## ifelse:
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/04b70756-8e04-4cf9-bbb8-76561820e9cb" />
+
 
 Synthesis requires three files as follows,
 
@@ -346,16 +355,33 @@ The Liberty files are present in the library path,
 • Genus Script file with .tcl file Extension commands are executed one by one to synthesize the netlist. Or use source run.tcl command in the terminal window to view the netlist, and a log file will be created in the working folder.
 
 #### Fig 8: Synthesis RTL Schematic using case and ifelseif construct
-<img width="1920" height="1200" alt="Screenshot 2026-10-31 162102" src="https://github.com/user-attachments/assets/58303310-6191-4213-987c-dc13e021bfa5" />
+## case:
+<img width="1920" height="1200" alt="Screenshot 2026-12-10 090415" src="https://github.com/user-attachments/assets/19ad2500-e0ef-452c-88c9-4555c44a1524" />
+
+## ifelse:
+<img width="1920" height="1200" alt="Screenshot 2026-12-10 092234" src="https://github.com/user-attachments/assets/456d2e95-f18c-49df-a7e1-091cc3a7eea2" />
 
 #### Fig 9: Area report of case and ifelseif construct
+## case:
 <img width="1920" height="1200" alt="Screenshot 2026-10-31 162157" src="https://github.com/user-attachments/assets/114fa1e7-12c5-4322-a3b2-36a6a8a0cd8d" />
 
+## ifelse:
+<img width="1920" height="1200" alt="Screenshot 2026-12-10 092329" src="https://github.com/user-attachments/assets/c4e2d826-5d68-425f-9d9b-9a76eb6f77bc" />
+
 #### Fig 10: Power Report of case and ifelseif construct
+## case:
+<img width="1920" height="1200" alt="Screenshot 2026-12-10 090523" src="https://github.com/user-attachments/assets/40a21a32-e3ad-4afd-801c-5dafa1428995" />
+
+## ifelse:
+<img width="1920" height="1200" alt="Screenshot 2026-12-10 092305" src="https://github.com/user-attachments/assets/9a194908-18bb-49b4-9a5b-ece28c89ad74" />
 
 #### Fig 11: Timing Report of case and ifelseif construct
+## case:
+<img width="1920" height="1200" alt="Screenshot 2026-12-10 090952" src="https://github.com/user-attachments/assets/b076baaa-85ba-4299-9aae-f3c99dc377e1" />
 
-#### Fig 12: Tabulate Area,Power and Timing Report Comparision of ALU using case and ifelseif construct
+## ifelse:
+<img width="1920" height="1200" alt="Screenshot 2026-12-10 092458" src="https://github.com/user-attachments/assets/d7e45de1-73b9-4486-bfd8-c660623c30f9" />
+
 
 ## Result
 The 32-bit ALU implemented using behavioural case statements and if–elseif constructs was successfully verified under Incisive (ncvlog/ncsim) for all tested vectors. Both implementations were functionally correct and synthesizable. Synthesis using Cadence Genus generated gate-level netlists along with area, timing, and power reports.
